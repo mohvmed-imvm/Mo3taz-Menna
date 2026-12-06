@@ -274,7 +274,7 @@ button { font-family: inherit; cursor: pointer; border: 0; }
 .photos figure:nth-child(1) { --tilt: -4deg; }
 .photos figure:nth-child(2) { --tilt: 3deg; margin-top: 18px; }
 .photos figure:nth-child(3) { --tilt: -2deg; }
-.photos img { display: block; width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 3px; }
+.photos img { display: block; width: 100%; aspect-ratio: 3/4; object-fit: contain; border-radius: 3px; }
 .photos figcaption { padding: 10px 0 12px; text-align: center; font-size: 13px; font-weight: 700; color: var(--muted); }
 .photos figure:hover { transform: rotate(0) scale(1.07) !important; z-index: 5; }
 
